@@ -1,0 +1,5 @@
+requests>=2.31
+pandas>=2.0
+openpyxl>=3.1
+# Outlook automation (Windows only). Only needed if use_outlook_signature/send via Outlook.
+pywin32>=306 ; platform_system == "Windows"
